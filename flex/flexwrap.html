@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex wrap</title>
+    <style>
+        /* nowrap*/
+        .nowrap{
+            display: flex;
+            flex-wrap: nowrap;
+            background-color: aquamarine;
+        }
+        .nowrap div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            width: 50px;
+        }
+        /* wrap */
+        .wrap{
+            display: flex;
+            flex-wrap: wrap;
+            background-color: aquamarine;
+        }
+        .wrap div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            width: 600px;
+        }
+        /* wrapreverse */
+        .wrapreverse{
+            display: flex;
+            flex-wrap: wrap-reverse;
+            background-color: aquamarine;
+        }
+        .wrapreverse div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            width: 50px;
+        }
+        /* flex flow */
+         .flexflow{
+            display:flex;
+            flex-flow: row wrap;
+            background-color: aquamarine;
+        }
+        .flexflow div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+        } 
+
+       
+    </style>
+</head>
+<body>
+   <!-- Flex nowrap-->
+    <h1>1.Flexwrap-nowrap</h1>
+    <div class="nowrap">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+        <div>14</div>
+        <div>15</div>
+        <div>16</div>
+    </div>
+    <!-- wrap -->
+    <h1>2.Flexwrap-wrap</h1>
+      <div class="wrap">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+        <div>14</div>
+        <div>15</div>
+        <div>16</div>
+    </div>
+    <!-- wrapreverse -->
+    <h1>3.Flexwrap-wrapreverse</h1>   
+    <div class="wrapreverse">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+        <div>14</div>
+        <div>15</div>
+        <div>16</div>
+    </div>
+
+
+        <!-- shorthand property-->
+    <h1>4.Flexflow</h1>   
+    <div class="flexflow">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+        <div>14</div>
+        <div>15</div>
+        <div>16</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex properties</title>
+    <style>
+        .container{
+            display:flex;
+            background-color: aquamarine;
+        }
+        .container div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            width: 50px;
+            background-image:url("../asserts/butterfly.svg");
+        }
+
+        .inline{
+            display:inline-flex;
+            background-color: aquamarine;
+        }
+        .inline div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            width: 50px;
+            background-image:url("../asserts/butterfly.svg");
+        }
+    </style>
+</head>
+<body>
+   <!-- 1.display-flex -->
+    <div class="container">
+        <caption>1.Flex</caption>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+    </div>
+    <br><br>
+    <!-- 2.display-Inline flex -->
+       <div class="inline">
+        <caption>2.Inline flex</caption>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+</body>
+</html>

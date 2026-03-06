@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex  Directions properties</title>
+    <style>
+        /* row */
+        .row{
+            display:flex;
+            flex-direction:row;
+            background-color: aquamarine;
+        }
+        .row div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            width: 50px;
+            background-image:url("../asserts/butterfly.svg");
+        }
+        /* row reverse */
+        .rowreverse{
+            display:flex;
+            flex-direction:row-reverse;
+            background-color: aquamarine;
+        }
+        .rowreverse div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            width: 50px;
+        }
+
+        .column{
+            display:flex;
+            flex-direction:column;
+            background-color: aquamarine;
+        }
+        .column div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            width: 50px;
+            background-image:url("../asserts/butterfly.svg");
+        }
+
+        .columnreverse{
+            display:flex;
+            flex-direction:column-reverse;
+            background-color: aquamarine;
+        }
+        .columnreverse div{
+            background-color: olivedrab;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            width: 50px;
+        }
+    </style>
+</head>
+<body>
+   <!-- Flex Directions-->
+    <h1>1.FlexDirection-row</h1>
+    <div class="row">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+    </div>
+    <h1>2.FlexDirection-rowreverse</h1>
+      <div class="rowreverse">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+    </div>
+
+    <h1>3.FlexDirection-column</h1>   
+    <div class="column">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+    </div>
+    
+    <h1>4.FlexDirection-columnreverse</h1> 
+    <div class="columnreverse">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+    </div>
+</body>
+</html>

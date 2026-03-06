@@ -1,0 +1,51 @@
+<html>
+
+<head>
+    <title>Gap property</title>
+    <style>
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            width: 250px;
+            background-color: lightblue;
+            margin-bottom: 20px;
+        }
+
+        .box {
+            width: 60px;
+            height: 60px;
+            background-color: orange;
+            text-align: center;
+            line-height: 60px;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Gap</h1>
+    <div class="container" style="gap: 20px;">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+    <h1>Gaprow</h1>
+    <div class="container" style="row-gap: 30px;">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+    <h1>Gapcolumn</h1>
+    <div class="container" style="column-gap: 30px;">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+
+</body>
+
+</html>

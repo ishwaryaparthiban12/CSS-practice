@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Detail Form</title>
+    <style>
+        body {
+            background-color: bisque;
+            margin: 0;
+            padding: 0;
+        }
+
+        form {
+            background-color: rgb(147, 193, 193);
+            padding: 20px;
+            margin: 20px;
+            border-radius: 20px;
+        }
+
+        .form-container {
+            width: 90%;
+            max-width: 800px;
+            margin: 40px auto;
+        }
+
+
+        label {
+            display: block;
+            font-weight: bolder;
+        }
+
+        input[type=text],
+        input[type=date] {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        input[type=submit] {
+            width: 10%;
+            background-color: blueviolet;
+            color: white;
+            padding: 10px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        button[type=submit]:hover {
+            background-color: cornsilk;
+        }
+
+        textarea {
+            width: 90%;
+            resize: none;
+            height: 70px;
+            margin-bottom: 10px;
+            border: 2px solid black;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 18px;
+        }
+
+        @media (max-width: 600px) {
+            .form-container {
+                padding: 20px;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Feedback Form(using HTML code with CSS styles)</h1>
+    <div class="form-container">
+        <form>
+            <div class="form-group">
+                <label for="fname">Frist Name</label>
+                <input type="text" id="fname" name="firstname" placeholder="Enter Your First Name">
+            </div>
+
+            <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lastname" placeholder="Enter Your Last Name">
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="DOB" name="dateofbirth" placeholder="Enter Your Date of birth">
+            </div>
+
+            <div class="form-group">
+                <label for="Degree">Degree</label>
+                <input type="text" id="Degree" name="Degree" placeholder="Enter Your Degree">
+            </div>
+
+            <div class="form-group">
+                <label for="City">City</label>
+                <input type="text" id="city" name="city" placeholder="Enter Your city Name">
+            </div>
+
+            <div class="form-group">
+                <label for="Feedback">Feedback:</label>
+                <textarea id="Feedback" name="Feedback" placeholder="FeedBack About Demo Class...."></textarea>
+            </div>
+
+            <button type="submit">submit</button>
+    </div>
+    </form>
+</body>
+
+</html>
